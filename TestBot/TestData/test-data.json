@@ -1,0 +1,12 @@
+{
+  "testData": [
+    {
+      "prompt": "What is the capital of UAE?",
+      "response": "Capital of the United Arab Emirates (UAE)"
+    },
+    {
+      "prompt": "عاصمة دولة الإمارات العربية المتحدة (الإمارات العربية المتحدة)",
+      "response": "عاصمة دولة الإمارات العربية المتحدة"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "uuid": "e4e5eac1-decd-45b9-9535-e1139f2f386a",
+  "name": "TestBot.SecurityValidationTests.VerifyInputSanitization_ScriptTags",
+  "children": [
+    "4548552c-47b9-41e3-b027-95c78a5148de"
+  ],
+  "befores": [],
+  "afters": [],
+  "links": [],
+  "start": 1768725208855,
+  "stop": 1768725212444
+}

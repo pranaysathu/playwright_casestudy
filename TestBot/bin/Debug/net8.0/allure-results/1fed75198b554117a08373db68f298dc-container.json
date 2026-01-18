@@ -1,0 +1,12 @@
+{
+  "uuid": "bdb18bda-1d29-4b04-a2dd-1839bc021df6",
+  "name": "TestBot.SecurityValidationTests.VerifySpecialCharactersSanitized",
+  "children": [
+    "3c343572-1ee3-4845-adf0-f34b7ac065f7"
+  ],
+  "befores": [],
+  "afters": [],
+  "links": [],
+  "start": 1768725212446,
+  "stop": 1768725215474
+}

@@ -1,0 +1,61 @@
+{
+  "uuid": "8eb83f32-3076-4807-ae1f-1b9031f0669f",
+  "historyId": "7d8fc9c91ef244257de1cae351ff74ed",
+  "testCaseId": "146e2f040e92975663df1c11235f6a38",
+  "fullName": "TestBot:TestBot.ChatTests.VerifyInputClearAsync()",
+  "labels": [
+    {
+      "name": "thread",
+      "value": "NonParallelWorker"
+    },
+    {
+      "name": "host",
+      "value": "BLR13-TEVJT0M6P"
+    },
+    {
+      "name": "language",
+      "value": "C#"
+    },
+    {
+      "name": "framework",
+      "value": "NUnit 3"
+    },
+    {
+      "name": "package",
+      "value": "TestBot"
+    },
+    {
+      "name": "testMethod",
+      "value": "VerifyInputClearAsync"
+    },
+    {
+      "name": "testClass",
+      "value": "ChatTests"
+    }
+  ],
+  "links": [],
+  "name": "VerifyInputClearAsync",
+  "status": "passed",
+  "stage": "finished",
+  "steps": [
+    {
+      "name": "Verify Input Clear",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1768725124657,
+      "stop": 1768725124664
+    }
+  ],
+  "attachments": [],
+  "parameters": [],
+  "start": 1768725124656,
+  "stop": 1768725124664
+}

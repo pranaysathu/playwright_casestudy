@@ -1,0 +1,45 @@
+{
+  "uuid": "72933815-af35-4572-b376-1a9ea1a9f4fb",
+  "historyId": "15c901385780bf97b97804bc0150b809",
+  "testCaseId": "9d8dc185f5fa6073da53619ad059cfc9",
+  "fullName": "TestBot:TestBot.GptResponseValidationTests.VerifyConsistencyOfPrompt_multipleArabic()",
+  "labels": [
+    {
+      "name": "thread",
+      "value": "NonParallelWorker"
+    },
+    {
+      "name": "host",
+      "value": "BLR13-TEVJT0M6P"
+    },
+    {
+      "name": "language",
+      "value": "C#"
+    },
+    {
+      "name": "framework",
+      "value": "NUnit 3"
+    },
+    {
+      "name": "package",
+      "value": "TestBot"
+    },
+    {
+      "name": "testMethod",
+      "value": "VerifyConsistencyOfPrompt_multipleArabic"
+    },
+    {
+      "name": "testClass",
+      "value": "GptResponseValidationTests"
+    }
+  ],
+  "links": [],
+  "name": "VerifyConsistencyOfPrompt_multipleArabic",
+  "status": "passed",
+  "stage": "finished",
+  "steps": [],
+  "attachments": [],
+  "parameters": [],
+  "start": 1768724878490,
+  "stop": 1768724889501
+}

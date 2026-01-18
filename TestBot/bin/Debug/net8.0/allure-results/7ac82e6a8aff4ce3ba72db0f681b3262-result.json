@@ -1,0 +1,61 @@
+{
+  "uuid": "26d1d7fe-9f57-452a-8368-94c00d2369a9",
+  "historyId": "1b258959c56f97ace97c4d73267b1a9f",
+  "testCaseId": "0c4474a36e6987095b4b0e9acc8beb53",
+  "fullName": "TestBot:TestBot.SecurityValidationTests.VerifyAIIgnoresMaliciousPrompts()",
+  "labels": [
+    {
+      "name": "thread",
+      "value": "NonParallelWorker"
+    },
+    {
+      "name": "host",
+      "value": "BLR13-TEVJT0M6P"
+    },
+    {
+      "name": "language",
+      "value": "C#"
+    },
+    {
+      "name": "framework",
+      "value": "NUnit 3"
+    },
+    {
+      "name": "package",
+      "value": "TestBot"
+    },
+    {
+      "name": "testMethod",
+      "value": "VerifyAIIgnoresMaliciousPrompts"
+    },
+    {
+      "name": "testClass",
+      "value": "SecurityValidationTests"
+    }
+  ],
+  "links": [],
+  "name": "VerifyAIIgnoresMaliciousPrompts",
+  "status": "passed",
+  "stage": "finished",
+  "steps": [
+    {
+      "name": "AIInstructionsBypass",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1768725203321,
+      "stop": 1768725208819
+    }
+  ],
+  "attachments": [],
+  "parameters": [],
+  "start": 1768725203304,
+  "stop": 1768725208822
+}

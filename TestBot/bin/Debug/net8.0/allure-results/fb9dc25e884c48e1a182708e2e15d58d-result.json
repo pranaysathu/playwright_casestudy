@@ -1,0 +1,65 @@
+{
+  "uuid": "2eca7f25-e3de-4a8b-8e11-c5e68a2b6ca4",
+  "historyId": "fe7af9d7724b4ded873d430db11186bd",
+  "testCaseId": "000757e25b6a13326b4f395a6ee700fb",
+  "fullName": "TestBot:TestBot.ChatTests.VerifyPromptResponse()",
+  "labels": [
+    {
+      "name": "thread",
+      "value": "NonParallelWorker"
+    },
+    {
+      "name": "host",
+      "value": "BLR13-TEVJT0M6P"
+    },
+    {
+      "name": "language",
+      "value": "C#"
+    },
+    {
+      "name": "framework",
+      "value": "NUnit 3"
+    },
+    {
+      "name": "package",
+      "value": "TestBot"
+    },
+    {
+      "name": "testMethod",
+      "value": "VerifyPromptResponse"
+    },
+    {
+      "name": "testClass",
+      "value": "ChatTests"
+    },
+    {
+      "name": "tag",
+      "value": "ChatTests"
+    }
+  ],
+  "links": [],
+  "name": "VerifyPromptResponse",
+  "status": "passed",
+  "stage": "finished",
+  "steps": [
+    {
+      "name": "Verify Prompt Response",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1768725566965,
+      "stop": 1768725571248
+    }
+  ],
+  "attachments": [],
+  "parameters": [],
+  "start": 1768725566964,
+  "stop": 1768725571248
+}

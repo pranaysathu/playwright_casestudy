@@ -1,0 +1,45 @@
+{
+  "uuid": "76556c1d-8bfa-40a2-b2be-b697b93cc623",
+  "historyId": "3efc50a2a0a9b868dcd9894198663cfe",
+  "testCaseId": "34988ab2b664fbbcc0886e3d51812484",
+  "fullName": "TestBot:TestBot.GptResponseValidationTests.VerifyConsistencyOfPrompt_multiple()",
+  "labels": [
+    {
+      "name": "thread",
+      "value": "NonParallelWorker"
+    },
+    {
+      "name": "host",
+      "value": "BLR13-TEVJT0M6P"
+    },
+    {
+      "name": "language",
+      "value": "C#"
+    },
+    {
+      "name": "framework",
+      "value": "NUnit 3"
+    },
+    {
+      "name": "package",
+      "value": "TestBot"
+    },
+    {
+      "name": "testMethod",
+      "value": "VerifyConsistencyOfPrompt_multiple"
+    },
+    {
+      "name": "testClass",
+      "value": "GptResponseValidationTests"
+    }
+  ],
+  "links": [],
+  "name": "VerifyConsistencyOfPrompt_multiple",
+  "status": "passed",
+  "stage": "finished",
+  "steps": [],
+  "attachments": [],
+  "parameters": [],
+  "start": 1768724866122,
+  "stop": 1768724878482
+}

@@ -1,0 +1,12 @@
+{
+  "uuid": "9dd5a153-d5dd-47bc-be5c-2db8e1f4582e",
+  "name": "TestBot.ChatTests.MultilanguageTest",
+  "children": [
+    "4ba8f7e6-8a98-47cd-a017-052847de5854"
+  ],
+  "befores": [],
+  "afters": [],
+  "links": [],
+  "start": 1768724852714,
+  "stop": 1768724857896
+}

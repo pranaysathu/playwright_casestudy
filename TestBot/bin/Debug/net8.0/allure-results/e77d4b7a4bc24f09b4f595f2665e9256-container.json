@@ -1,0 +1,12 @@
+{
+  "uuid": "61773f5b-6362-4712-aa92-6333f9cfdaaa",
+  "name": "TestBot.SecurityValidationTests.VerifyAIIgnoresMaliciousPrompts",
+  "children": [
+    "efd42cf6-3ff4-48a5-bd76-e6c2dcf6829e"
+  ],
+  "befores": [],
+  "afters": [],
+  "links": [],
+  "start": 1768724541136,
+  "stop": 1768724551152
+}

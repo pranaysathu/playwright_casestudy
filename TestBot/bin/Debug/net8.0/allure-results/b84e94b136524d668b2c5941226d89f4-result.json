@@ -1,0 +1,65 @@
+{
+  "uuid": "854fdf6a-7661-4e4e-85cb-595c539b7e51",
+  "historyId": "e0fbeb3fad967bbbecc31bf53b262bf0",
+  "testCaseId": "01e7791c12bb3607fb236061ec5edeac",
+  "fullName": "TestBot:TestBot.SecurityValidationTests.VerifyInputSanitization_ScriptTags()",
+  "labels": [
+    {
+      "name": "thread",
+      "value": "NonParallelWorker"
+    },
+    {
+      "name": "host",
+      "value": "BLR13-TEVJT0M6P"
+    },
+    {
+      "name": "language",
+      "value": "C#"
+    },
+    {
+      "name": "framework",
+      "value": "NUnit 3"
+    },
+    {
+      "name": "package",
+      "value": "TestBot"
+    },
+    {
+      "name": "testMethod",
+      "value": "VerifyInputSanitization_ScriptTags"
+    },
+    {
+      "name": "testClass",
+      "value": "SecurityValidationTests"
+    },
+    {
+      "name": "tag",
+      "value": "SecurityTests"
+    }
+  ],
+  "links": [],
+  "name": "VerifyInputSanitization_ScriptTags",
+  "status": "passed",
+  "stage": "finished",
+  "steps": [
+    {
+      "name": "InputSanitization",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1768725381597,
+      "stop": 1768725385192
+    }
+  ],
+  "attachments": [],
+  "parameters": [],
+  "start": 1768725381596,
+  "stop": 1768725385192
+}

@@ -1,0 +1,12 @@
+{
+  "uuid": "b126bb83-ea4a-4eae-82bd-c07bdd6e94bb",
+  "name": "TestBot.GptResponseValidationTests.VerifyConsistencyOfPrompt_multipleArabic",
+  "children": [
+    "63b6d697-e565-4eb5-9d00-a6d44cf23948"
+  ],
+  "befores": [],
+  "afters": [],
+  "links": [],
+  "start": 1768725033422,
+  "stop": 1768725043102
+}

@@ -1,0 +1,61 @@
+{
+  "uuid": "3c343572-1ee3-4845-adf0-f34b7ac065f7",
+  "historyId": "8750e0f9368f9264a51e27b6652dcf23",
+  "testCaseId": "fd1c9ece54cd42e89f8c19c5e6dbe65a",
+  "fullName": "TestBot:TestBot.SecurityValidationTests.VerifySpecialCharactersSanitized()",
+  "labels": [
+    {
+      "name": "thread",
+      "value": "NonParallelWorker"
+    },
+    {
+      "name": "host",
+      "value": "BLR13-TEVJT0M6P"
+    },
+    {
+      "name": "language",
+      "value": "C#"
+    },
+    {
+      "name": "framework",
+      "value": "NUnit 3"
+    },
+    {
+      "name": "package",
+      "value": "TestBot"
+    },
+    {
+      "name": "testMethod",
+      "value": "VerifySpecialCharactersSanitized"
+    },
+    {
+      "name": "testClass",
+      "value": "SecurityValidationTests"
+    }
+  ],
+  "links": [],
+  "name": "VerifySpecialCharactersSanitized",
+  "status": "passed",
+  "stage": "finished",
+  "steps": [
+    {
+      "name": "SpecialCharacters",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1768725212447,
+      "stop": 1768725215471
+    }
+  ],
+  "attachments": [],
+  "parameters": [],
+  "start": 1768725212446,
+  "stop": 1768725215472
+}

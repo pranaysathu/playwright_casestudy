@@ -1,0 +1,12 @@
+{
+  "uuid": "c38b36ec-7b87-4a60-ad56-39bf6aadf30a",
+  "name": "TestBot.ChatTests.VerifyInputClearAsync",
+  "children": [
+    "2fa98870-fb43-464d-a2ea-8da43e6b8fad"
+  ],
+  "befores": [],
+  "afters": [],
+  "links": [],
+  "start": 1768725571255,
+  "stop": 1768725571265
+}

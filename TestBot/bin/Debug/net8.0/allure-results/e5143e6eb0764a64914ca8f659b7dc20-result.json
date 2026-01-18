@@ -1,0 +1,74 @@
+{
+  "uuid": "c387205f-7bfb-4632-b98f-6bf6ea96dfb2",
+  "historyId": "da2d9e2e0cbaa7d3fb4e26473c828bc2",
+  "testCaseId": "e7978a6fe323f9990f7c022b7704ae42",
+  "fullName": "TestBot:TestBot.ChatTests.VerifyUIElements()",
+  "labels": [
+    {
+      "name": "thread",
+      "value": "NonParallelWorker"
+    },
+    {
+      "name": "host",
+      "value": "BLR13-TEVJT0M6P"
+    },
+    {
+      "name": "language",
+      "value": "C#"
+    },
+    {
+      "name": "framework",
+      "value": "NUnit 3"
+    },
+    {
+      "name": "package",
+      "value": "TestBot"
+    },
+    {
+      "name": "testMethod",
+      "value": "VerifyUIElements"
+    },
+    {
+      "name": "testClass",
+      "value": "ChatTests"
+    },
+    {
+      "name": "tag",
+      "value": "ChatTests"
+    }
+  ],
+  "links": [],
+  "name": "VerifyUIElements",
+  "status": "passed",
+  "statusDetails": {
+    "known": false,
+    "muted": false,
+    "flaky": false,
+    "message": "Required elements loaded",
+    "trace": "   at TestBot.ChatTests.VerifyUIElements() in C:\\Users\\psathu\\Desktop\\Sathu\\Learn Poc\\Playwright_caseStudy\\TestBot\\ChatTests.cs:line 33\r\n   at Allure.Net.Commons.Steps.AllureAbstractStepAspect.WrapAsync(Func`2 target, Object[] args, MethodBase metadata, String stepName, List`1 stepParameters)\r\n   at NUnit.Framework.Internal.TaskAwaitAdapter.GenericAdapter`1.BlockUntilCompleted()\r\n   at NUnit.Framework.Internal.MessagePumpStrategy.NoMessagePumpStrategy.WaitForCompletion(AwaitAdapter awaiter)\r\n   at NUnit.Framework.Internal.AsyncToSyncAdapter.Await(Func`1 invoke)\r\n   at NUnit.Framework.Internal.Commands.TestMethodCommand.RunTestMethod(TestExecutionContext context)\r\n   at NUnit.Framework.Internal.Commands.TestMethodCommand.Execute(TestExecutionContext context)\r\n   at NUnit.Framework.Internal.Commands.BeforeAndAfterTestCommand.<>c__DisplayClass1_0.<Execute>b__0()\r\n   at NUnit.Framework.Internal.Commands.DelegatingTestCommand.RunTestMethodInThreadAbortSafeZone(TestExecutionContext context, Action action)\r\n"
+  },
+  "stage": "finished",
+  "steps": [
+    {
+      "name": "Verify UI Elements Load",
+      "status": "broken",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false,
+        "message": "Required elements loaded",
+        "trace": "NUnit.Framework.SuccessException: Required elements loaded\r\n   at NUnit.Framework.Assert.Pass(String message, Object[] args)\r\n   at NUnit.Framework.Assert.Pass(String message)\r\n   at TestBot.ChatTests.VerifyUIElements() in C:\\Users\\psathu\\Desktop\\Sathu\\Learn Poc\\Playwright_caseStudy\\TestBot\\ChatTests.cs:line 33\r\n   at Allure.Net.Commons.Steps.AllureAbstractStepAspect.WrapAsync(Func`2 target, Object[] args, MethodBase metadata, String stepName, List`1 stepParameters)"
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1768725327667,
+      "stop": 1768725329562
+    }
+  ],
+  "attachments": [],
+  "parameters": [],
+  "start": 1768725327640,
+  "stop": 1768725329589
+}

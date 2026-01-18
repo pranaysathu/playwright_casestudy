@@ -1,0 +1,15 @@
+{
+  "uuid": "ad3ef358-9abf-448a-a705-16a7e516a7d2",
+  "name": "TestBot.ChatTests",
+  "children": [
+    "e2e9606a-53cd-40c6-a98a-f1b05584d35a",
+    "92cd9b76-0778-4bd1-8b70-30cd00e7cc73",
+    "8eb83f32-3076-4807-ae1f-1b9031f0669f",
+    "d433080c-d9c3-48ea-877b-e3d6093e06a8"
+  ],
+  "befores": [],
+  "afters": [],
+  "links": [],
+  "start": 1768725109773,
+  "stop": 1768725129369
+}

@@ -1,0 +1,61 @@
+{
+  "uuid": "d433080c-d9c3-48ea-877b-e3d6093e06a8",
+  "historyId": "22fe4ce74f39dbd0d514cdd6bce2785d",
+  "testCaseId": "6d110753c71b6ed7236dbe82be0201db",
+  "fullName": "TestBot:TestBot.ChatTests.MultilanguageTest()",
+  "labels": [
+    {
+      "name": "thread",
+      "value": "NonParallelWorker"
+    },
+    {
+      "name": "host",
+      "value": "BLR13-TEVJT0M6P"
+    },
+    {
+      "name": "language",
+      "value": "C#"
+    },
+    {
+      "name": "framework",
+      "value": "NUnit 3"
+    },
+    {
+      "name": "package",
+      "value": "TestBot"
+    },
+    {
+      "name": "testMethod",
+      "value": "MultilanguageTest"
+    },
+    {
+      "name": "testClass",
+      "value": "ChatTests"
+    }
+  ],
+  "links": [],
+  "name": "MultilanguageTest",
+  "status": "passed",
+  "stage": "finished",
+  "steps": [
+    {
+      "name": "Multilanguage Support",
+      "status": "passed",
+      "statusDetails": {
+        "known": false,
+        "muted": false,
+        "flaky": false
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1768725124677,
+      "stop": 1768725129362
+    }
+  ],
+  "attachments": [],
+  "parameters": [],
+  "start": 1768725124675,
+  "stop": 1768725129362
+}

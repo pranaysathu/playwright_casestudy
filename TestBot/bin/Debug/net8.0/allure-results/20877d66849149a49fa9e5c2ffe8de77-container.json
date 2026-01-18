@@ -1,0 +1,12 @@
+{
+  "uuid": "af54b9fa-95ed-4ccc-aa79-2ed6686fb4a4",
+  "name": "TestBot.ChatTests.VerifyPromptResponse",
+  "children": [
+    "32fa4388-f0f7-4c57-93ee-9e4a36537e43"
+  ],
+  "befores": [],
+  "afters": [],
+  "links": [],
+  "start": 1768724848451,
+  "stop": 1768724852691
+}
